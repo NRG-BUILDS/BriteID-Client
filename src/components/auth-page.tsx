@@ -3,7 +3,6 @@ import {
   ArrowRight,
   Braces,
   CircleHelp,
-  Fingerprint,
   LockKeyhole,
   ShieldCheck,
   UserRound,
@@ -95,9 +94,7 @@ export function AuthPage({
       </section>
       <section className="flex min-h-[480px] flex-col p-6 sm:p-8 lg:px-14">
         <form className="m-auto w-full max-w-sm py-10" onSubmit={submit}>
-          <span className="grid size-11 place-items-center rounded-xl bg-teal/10 text-teal">
-            <Fingerprint size={22} />
-          </span>
+          <Brand variant="dark" />
           <h2 className="mt-5 font-display text-2xl font-bold tracking-tight text-ink">
             {isSignup ? "Create your workspace" : "Welcome back"}
           </h2>
